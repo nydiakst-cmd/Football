@@ -1,0 +1,162 @@
+nav ul{
+    justify-content: center;
+    list-style: none;
+    display: flex;
+}
+nav ul li{
+    margin: 10px;
+    padding: 10px;
+    transition: transform 0.3s;
+}
+nav ul li:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgb(109, 54, 130);
+    border-radius: 10px;
+    animation: gradientFlow 6s linear infinite;
+}
+nav{
+    background-color: beige;
+}
+.country{
+    text-align: center;
+    background-color: rgb(216, 216, 216);
+    border-radius: 5px;
+}
+nav ul li a{
+    color: black;
+}
+.img1{
+    width: 600px;
+    height: 400px;
+}
+.img2{
+    float: right;
+    width: 650px;
+    height: 400px;
+    margin: 30px 10px 0px 0px; 
+}
+main p{
+    float: right;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0px 0px 10px 20px;
+    text-align: center;
+}
+.player{
+    display: flex;
+    justify-content: space-between;
+}
+.player1{
+    display: flex;
+    justify-content: space-between;
+}
+.parg-box{
+    padding-top: 38px;
+}
+.parg-box1{
+    padding-top: 50px;
+}
+.clubs{
+    width: 300px;
+    height: 200px;
+    margin: 30px;
+}
+.first_clubs{
+    text-align: center;
+    margin-top: 70px;
+}
+@keyframes anim {
+   from {
+    transform: matrix3d(10);
+   }
+   to {
+    transform: scale(1);
+   }
+}
+.fx-activate:hover {
+    transform: rotateX(10deg);
+}
+body{
+    background-image: url(https://img.freepik.com/premium-vector/national-football-team-new-york-scored-goal-ball-goal-net-while-football-supporters-are-waving-new-york-flag-background_292608-40794.jpg?semt=ais_hybrid&w=740&q=80);
+}
+.box{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    border: 300px;
+    border-color: rgb(64, 70, 131);
+    border-radius: 15px;
+}
+.logo-box{
+    width:  1290px;
+    height: 400px;
+    margin: 30px;
+    background-color: rgb(147, 137, 157);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    box-shadow: 20px;
+    opacity: 0;
+    transform: translateY(50px);
+    animation: fadeUp 0.8s ease forwards;
+}
+.logo-box:nth-child(1)  {animation-delay: 0.8s;}
+.logo-box:nth-child(2)  {animation-delay: 0.10s;}
+.logo-box:nth-child(3)  {animation-delay: 0.12s;}
+.logo-box:nth-child(4)  {animation-delay: 0.14s;}
+
+@keyframes fadeUp {
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.logo-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+.clubs1{
+    width: 400px;
+    height: 270px;
+    margin: 30px;
+}
+.clubs2{
+    width: 250px;
+    height: 190px;
+    margin: 30px;
+}
+.Legends {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap:20px;
+    flex-direction: column;
+}
+.Legends img {
+    width: 300px;
+    height: 300px;
+}
+.leftt {
+    margin-top: 150px;
+    margin-right: 800px;
+    font-family: fantasy;
+    display: flex;
+    text-align: right;
+    flex-direction: column;
+    width: 1000px;
+    justify-content: space-between;
+    opacity:0;
+    transform:translateX(-100px);
+    transition:0.7s;
+}
+#open:checked ~ .leftt{
+
+    opacity:1;
+
+    transform:translateX(100px);
+
+}

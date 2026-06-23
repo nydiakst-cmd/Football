@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Box Info</title>
+
+<style>
+
+body{
+    background:#111;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial;
+}
+
+/* БОКС */
+.box{
+    width:300px;
+    background:#1f1f1f;
+    color:white;
+    padding:20px;
+    border-radius:20px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+/* Эффект наведения */
+.box:hover{
+    transform:scale(1.03);
+}
+
+/* Скрытая информация */
+.info{
+    margin-top:15px;
+    opacity:0;
+    max-height:0;
+    overflow:hidden;
+    transition:0.5s;
+    color:#cfcfcf;
+}
+
+/* Когда активен */
+.info.active{
+    opacity:1;
+    max-height:200px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="box" onclick="toggleInfo()">
+
+    <h2>Football Card ⚽</h2>
+    <p>Нажми чтобы открыть</p>
+
+    <div class="info" id="info">
+        Тут может быть любая информация:
+        <br><br>
+        • описание<br>
+        • текст<br>
+        • фото<br>
+        • кнопки<br>
+        • ссылки
+    </div>
+
+</div>
+
+<script>
+
+function toggleInfo(){
+    document
+        .getElementById("info")
+        .classList.toggle("active");
+}
+
+</script>
+
+</body>
+</html>
+
+
+
+onclick="showLeftt()"
+
+margin-top: -280px;
+
+
+
+gap: 20px;
+flex-direction: row;
+align-items: center;
+display: flex;

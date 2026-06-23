@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Slide Text</title>
+
+<style>
+
+body{
+    background:#d9d9d9;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    font-family:Arial;
+}
+
+/* Основной блок */
+.container{
+    position:relative;
+    width:1000px;
+    height:500px;
+}
+
+/* Футболист */
+.player{
+    position:absolute;
+    left:50px;
+    bottom:0;
+    width:300px;
+    cursor:pointer;
+    z-index:2;
+}
+
+/* Текст */
+.info{
+    position:absolute;
+
+    left:250px; /* старт почти внутри картинки */
+    top:120px;
+
+    width:500px;
+
+    opacity:0;
+
+    transform:translateX(-100px);
+
+    transition:0.8s ease;
+
+    z-index:1;
+}
+
+/* Когда нажали */
+.info.active{
+    opacity:1;
+
+    transform:translateX(170px);
+}
+
+/* Заголовок */
+.info h1{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+/* Описание */
+.info p{
+    font-size:24px;
+    font-weight:bold;
+    line-height:1.5;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Картинка -->
+    <img
+        src="https://cdn.futbin.com/content/fifa19/img/players/p246533.png?v=23"
+        class="player"
+        id="player"
+    >
+
+    <!-- Текст -->
+    <div class="info" id="info">
+
+        <h1>Роберто Карлос</h1>
+
+        <p>
+            Легендарный бразильский футболист,
+            известный мощными ударами
+            и невероятной скоростью.
+        </p>
+
+    </div>
+
+</div>
+
+<script>
+
+const player = document.getElementById("player");
+const info = document.getElementById("info");
+
+player.addEventListener("click", () => {
+
+    info.classList.toggle("active");
+
+});
+
+</script>
+
+</body>
+</html>

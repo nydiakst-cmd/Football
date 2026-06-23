@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Возраст через 5 лет</h2>
+    <input type="number" id="age" placeholder="Введите возраст">
+    <button onclick="task()">Узнать</button>
+    <p id="result"></p>
+    <script>
+        function task() {
+        let age = parseInt(document.getElementById("age").value);
+        document.getElementById("result").textContent = "Через 5 лет вам бует " +(age+5) + "лет";
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,486 @@
+nav ul{
+    justify-content: center;
+    list-style: none;
+    display: flex;
+}
+nav ul li{
+    margin: 10px;
+    padding: 10px;
+    transition: transform 0.3s;
+}
+nav ul li:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgb(0, 0, 0);
+    border-radius: 10px;
+    animation: gradientFlow 6s linear infinite;
+}
+nav{
+    background-color: rgb(92, 92, 92);
+}
+.country{
+    text-align: center;
+    background-color: rgb(110, 110, 110);
+    border-radius: 5px;
+    font-family: sans-serif;
+}
+nav ul li a{
+    color: black;
+}
+.anim {
+    font-family: cursive;
+}
+.img1{
+    width: 600px;
+    height: 400px;
+    animation: anime 3s;
+}
+@keyframes anime{
+    0%{
+        transform: translateX(-300px); 
+        
+    }
+    100%{
+        transform: translateX(0px);
+    }
+}
+.img2{
+    float: right;
+    width: 650px;
+    height: 400px;
+    margin: 30px 10px 0px 0px; 
+    animation: img2 3s;
+}
+@keyframes img2{
+    0%{
+        transform: translateX(300px);
+    }
+    100%{
+        transform: translateX(0px);
+    }
+}
+main p{
+    float: right;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0px 0px 10px 20px;
+    text-align: center;
+}
+.player{
+    display: flex;
+    justify-content: space-between;
+}
+.player1{
+    display: flex;
+    justify-content: space-between;
+}
+.parg-box{
+    padding-top: 38px;
+    max-width:1500px;
+    margin-right: 50px;
+}
+.parg-box1{
+    padding-top: 50px;
+}
+.clubs{
+    width: 300px;
+    height: 200px;
+    margin: 30px;
+}
+.clubs:hover {
+   animation: alternate;
+}
+.first_clubs{
+    text-align: center;
+    margin-top: 70px;
+}
+@keyframes anim {
+   from {
+    transform: matrix3d(10);
+   }
+   to {
+    transform: scale(1);
+   }
+}
+.fx-activate:hover {
+    transform: rotateX(10deg);
+}
+body{
+    background-image: url(https://img.freepik.com/premium-vector/national-football-team-new-york-scored-goal-ball-goal-net-while-football-supporters-are-waving-new-york-flag-background_292608-40794.jpg?semt=ais_hybrid&w=740&q=80);
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(10px);
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.box{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    border: 300px;
+    border-color: rgb(0, 0, 0);
+    border-radius: 15px;
+}
+.logo-box h1{
+    text-align: center;
+}
+.logo-box{
+    width:  1290px;
+    height: 400px;
+    margin: 30px;
+    text-align: center;
+    background-color: rgb(147, 137, 157);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    box-shadow: 20px;
+    animation: slideDown 8s ease;
+}
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0px);
+
+    }
+}
+.clubs1{
+    width: 400px;
+    height: 270px;
+    margin: 30px;
+}
+.clubs2{
+    width: 250px;
+    height: 190px;
+    margin: 30px;
+}
+.legend-box {
+    margin: 100px;
+}
+.card {
+    position: relative;
+}
+.leftt {
+    margin-top: -250px;
+    margin-left: 70px;
+    font-family: fantasy;
+    display: flex;
+    text-align: right;
+    flex-direction: column;
+    width: 400px;
+    justify-content: space-between;
+    opacity:0;
+    transform:translateX(200px);
+    transition:0.9s ease;
+    
+}
+.card.active .leftt {
+    opacity: 1;
+    transform:translateX(250px);
+}
+.rightt {
+    margin-left: 700px;
+    margin-top: 100px;
+    font-family: fantasy;
+    display: flex;
+    width: 400px;
+    opacity: 0;
+    transform: translateX(200px);
+    transition: 0.9s ease;
+}
+.card.active .rightt {
+    opacity: 1;
+    transform:translateX(120px);
+}
+.leftt2 {
+    margin-top: -270px;
+    margin-left: 70px;
+    font-family: fantasy;
+    display: flex;
+    flex-direction: row;
+    width: 400px;
+    text-align: right;
+    justify-content: space-between;
+    opacity: 0;
+    transform: translateX(200px);
+    transition: 0.9s ease;
+}
+.card.active .leftt2 {
+    opacity: 1;
+    transform: translateX(250px);
+}
+.rightt2 {
+     margin-left: 700px;
+     margin-top: 100px;
+    font-family: fantasy;
+    display: flex;
+    flex-direction: row;
+    width: 400px;
+    text-align: left;
+    gap: 20px;
+    opacity: 0;
+    transform: translateX(200px);
+    transition: 0.9s ease;
+}
+.card.active .rightt2 {
+    opacity: 1;
+    transform: translateX(120px);
+}
+.legends {
+    flex-direction: column;
+    width: 300px;
+    height: 300px;
+    margin: 30px;
+    margin-top: 60px;
+    cursor: pointer;
+}
+.legends2 {
+    flex-direction: column;
+    width: 300px;
+    height: 300px;
+    margin: 30px;
+    margin-top: 30px;
+    margin-left: 50px;
+    cursor: pointer;
+}
+.rightp {
+    float: right;
+    width: 300px;
+    height: 300px;
+   margin-top: -80px;
+   margin-right: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+}
+.leftp {
+    float: right;
+    width: 300px;
+    height: 300px;
+   margin-top: -60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 25px;
+    cursor: pointer;
+}
+.legend1 {
+    display: flex;
+    justify-content: space-between;
+    bottom: 0;
+    z-index: 2;
+    cursor: pointer;
+    transition: 0.4s;
+}
+.legend1:hover {
+    transform: scale(1.02);
+}
+.icon-club {
+    width: 300px;
+    height: 300px;
+}
+.wc {
+    position: relative;
+}
+.wc22 {
+    text-align: center;
+    margin-top: 250px;
+    font-family: sans-serif;
+}
+.wc22img1 {
+    width: 400px;
+    height: 200px;
+    margin-left: 270px;
+    margin-top: 80px;
+    z-index: 2;
+    position: relative;
+    background-color: white;
+    transition: 0.5s;
+}
+.wc22img1:hover{
+    transform: translateX(-200px) rotate(-90deg);
+}
+.wc22img2 {
+    width: 400px;
+    height: 200px;
+    margin-left: 300px;
+    margin-top: 80px;
+    z-index: 2;
+    position: relative;
+    transition: 0.5s;
+}
+.wc22img2:hover{
+    transform: translateX(200px) rotate(90deg);
+}
+.wc22h1 {
+    text-align: center;
+    margin-top: -140px;
+    font-family: cursive;
+    font-size: 50px;
+}
+.France {
+    text-align: center;
+    margin-top: 100px;
+    margin-right: 630px;
+}
+.Argentina {
+    text-align: center;
+    margin-top: -85px;
+    margin-left: 495px;
+}
+li {
+    list-style: none;
+}
+.France1 img {
+    width: 20px;
+    height: 20px;
+}
+.goal1{
+    margin-top: -100px;
+}
+.France1 {
+    margin: 10px;
+    margin-top: -10px;
+}
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.6s ease;
+}
+.animate-on-scroll.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+.gameimg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 100px;
+    margin-top: 50px;
+    margin-left: 595px;
+}
+.game {
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: -2.3;
+    background-image: url(https://img.championat.com/news/big/u/w/besplatnoe-obnovlenie-fifa-21-do-nekstgen-versij-vyshlo-na-den-ranshe_16069968561116023879.jpg);
+    background-size: 100%;
+    height: 500px;
+    width: auto;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(10px);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    
+}
+.game::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url(https://img.championat.com/news/big/u/w/besplatnoe-obnovlenie-fifa-21-do-nekstgen-versij-vyshlo-na-den-ranshe_16069968561116023879.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(10px);
+    transform: scale(1.1);
+    z-index: -1;
+}
+.ronaldo{
+    width: 200px;
+    height: 200px;
+    margin-left: 150px;
+    border-radius: 10px;
+    margin-top: -250px;
+}
+.hazard{
+    width: 200px;
+    height: 200px;
+    margin-left: 300px;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+.mbappe{
+    width: 200px;
+    height: 200px;
+    margin-left: 300px;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+.back{
+    z-index: 1;
+    width: 150px;
+    height: 200px;
+    margin-left: -280px;
+}
+.back2{
+    z-index: 1;
+    width: 150px;
+    height: 200px;
+    position: absolute;
+    margin-top: 75px;
+    margin-left: -280px;
+}
+.fifa1 {
+    flex-direction: column;
+    text-align: justify;
+    hyphens: auto;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    width: 200px;
+    margin-top: 0px;
+    display: flex;
+}
+.tittle {
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-style: italic;
+    color: beige;
+    font-size: 60px;
+    margin-top: 50px;
+}
+footer ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    margin: 0;
+    background-color: rgb(89, 89, 89);
+    height: 250px;
+    
+    
+}
+body {
+    margin: 0;
+    padding: 0;
+}
+.icons{
+    display: flex;
+    justify-content: flex-start;
+    gap: 70px;
+    padding: 0;
+    margin: 20px 0 0 0;
+}
+.icons li{
+    display: block;
+}
+.icon img {
+    width: 90px;
+    display: block;
+    margin-top: 105px;
+    margin-left: -1300px;
+    display: flex;
+}
+.itext {
+    margin-top: 30px;
+    margin-left: 280px;
+    width: 100%;
+    text-align: center;
+    color: bisque;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
